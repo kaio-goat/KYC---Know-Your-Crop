@@ -1,0 +1,46 @@
+{
+  "balcony": {
+    "baseline_top3": [
+      "spinach",
+      "coriander",
+      "radish"
+    ],
+    "trials_requested": 100,
+    "valid_trials": 100,
+    "invalid_geometry_trials": 0,
+    "top1_retention": 0.22,
+    "exact_top3_retention": 0.0,
+    "mean_top3_overlap": 0.35333333333333333,
+    "no_match_rate": 0.35,
+    "top1_counts": {
+      "radish": 26,
+      "spinach": 22,
+      "coriander": 8,
+      "fenugreek": 8,
+      "beetroot": 1
+    },
+    "perturbations": "sun \u00b11h, temperature \u00b12\u00b0C, pH \u00b10.2, depth \u00b12cm, capacity \u00b110%; diameter +/-2cm, water check interval +/-1 day; illustrative ranges"
+  },
+  "terrace": {
+    "baseline_top3": [
+      "brinjal",
+      "tomato",
+      "chilli"
+    ],
+    "trials_requested": 100,
+    "valid_trials": 100,
+    "invalid_geometry_trials": 0,
+    "top1_retention": 0.18,
+    "exact_top3_retention": 0.1,
+    "mean_top3_overlap": 0.24666666666666667,
+    "no_match_rate": 0.35,
+    "top1_counts": {
+      "onion": 29,
+      "brinjal": 18,
+      "tomato": 9,
+      "beans": 8,
+      "gongura": 1
+    },
+    "perturbations": "sun \u00b11h, temperature \u00b12\u00b0C, pH \u00b10.2, depth \u00b12cm, capacity \u00b110%; diameter +/-2cm, water check interval +/-1 day; illustrative ranges"
+  }
+}

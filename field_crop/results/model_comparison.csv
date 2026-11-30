@@ -1,0 +1,3 @@
+model,test_accuracy,test_macro_f1
+naive_bayes,1.0,1.0
+random_forest,0.9977272727272727,0.997725851384388

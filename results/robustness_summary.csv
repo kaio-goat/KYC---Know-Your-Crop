@@ -1,0 +1,3 @@
+,top1_retention,exact_top3_retention,mean_top3_overlap,no_match_rate
+balcony,0.22,0.0,0.35333333333333333,0.35
+terrace,0.18,0.1,0.24666666666666667,0.35

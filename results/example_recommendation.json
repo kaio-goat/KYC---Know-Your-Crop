@@ -1,0 +1,825 @@
+{
+  "matches": [
+    {
+      "plant_id": "spinach",
+      "common_name": "Spinach (palak)",
+      "category": "vegetable",
+      "score": 0.8469187134160108,
+      "confidence": "low",
+      "status": "conditional",
+      "checks": {
+        "light_margin_hours": 1.0,
+        "light_type_match": 1.0,
+        "temperature_margin_c": -1.0,
+        "ph_margin": 0.5,
+        "diameter_margin_cm": 5.0,
+        "depth_margin_cm": 7.0,
+        "volume_margin_l": 6.0,
+        "space_margin_m2": 1.99,
+        "water_margin_days": 0.0,
+        "location_match": 1.0,
+        "drainage_match": 1.0,
+        "support_match": null,
+        "season_match": 1.0
+      },
+      "warnings": [
+        "Provisional catalogue requirements; model trained on synthetic labels.",
+        "Unverified or unavailable checks: support_match",
+        "Outside listed preferred temperature range."
+      ],
+      "estimated_fields": "sunlight_hours_min;sunlight_class;temperature_min;temperature_max;temperature_min_c;temperature_max_c;ph_min;ph_max;pot_diameter_min_cm;pot_depth_min_cm;pot_volume_min_l;water_check_days;water_need;growing_medium;hyderabad_sowing_months;spacing_cm;common_pests;indoor_suitable;balcony_suitable;terrace_suitable;drainage_required",
+      "training_support_distance": 0.6944197126081318,
+      "outside_synthetic_support": false
+    },
+    {
+      "plant_id": "coriander",
+      "common_name": "Coriander",
+      "category": "vegetable",
+      "score": 0.7674743260188361,
+      "confidence": "low",
+      "status": "conditional",
+      "checks": {
+        "light_margin_hours": 1.0,
+        "light_type_match": 1.0,
+        "temperature_margin_c": -1.0,
+        "ph_margin": 0.5,
+        "diameter_margin_cm": 5.0,
+        "depth_margin_cm": 5.0,
+        "volume_margin_l": 4.4,
+        "space_margin_m2": 1.9936,
+        "water_margin_days": 0.0,
+        "location_match": 1.0,
+        "drainage_match": 1.0,
+        "support_match": null,
+        "season_match": 1.0
+      },
+      "warnings": [
+        "Provisional catalogue requirements; model trained on synthetic labels.",
+        "Unverified or unavailable checks: support_match",
+        "Outside listed preferred temperature range."
+      ],
+      "estimated_fields": "sunlight_hours_min;sunlight_class;temperature_min;temperature_max;temperature_min_c;temperature_max_c;ph_min;ph_max;pot_diameter_min_cm;pot_depth_min_cm;water_check_days;water_need;growing_medium;days_to_harvest;hyderabad_sowing_months;spacing_cm;common_pests;indoor_suitable;balcony_suitable;terrace_suitable;drainage_required",
+      "training_support_distance": 0.7198459875531299,
+      "outside_synthetic_support": false
+    },
+    {
+      "plant_id": "radish",
+      "common_name": "Radish (short-root)",
+      "category": "vegetable",
+      "score": 0.7615125968124542,
+      "confidence": "low",
+      "status": "conditional",
+      "checks": {
+        "light_margin_hours": 0.0,
+        "light_type_match": 1.0,
+        "temperature_margin_c": 1.0,
+        "ph_margin": 0.5,
+        "diameter_margin_cm": 5.0,
+        "depth_margin_cm": 5.0,
+        "volume_margin_l": 11.0,
+        "space_margin_m2": 1.9936,
+        "water_margin_days": 0.0,
+        "location_match": 1.0,
+        "drainage_match": 1.0,
+        "support_match": null,
+        "season_match": 1.0
+      },
+      "warnings": [
+        "Provisional catalogue requirements; model trained on synthetic labels.",
+        "Unverified or unavailable checks: support_match"
+      ],
+      "estimated_fields": "sunlight_hours_min;sunlight_class;temperature_min;temperature_max;temperature_min_c;temperature_max_c;ph_min;ph_max;pot_diameter_min_cm;pot_depth_min_cm;water_check_days;water_need;growing_medium;hyderabad_sowing_months;spacing_cm;common_pests;indoor_suitable;balcony_suitable;terrace_suitable;drainage_required",
+      "training_support_distance": 0.5941503889285438,
+      "outside_synthetic_support": false
+    },
+    {
+      "plant_id": "fenugreek",
+      "common_name": "Fenugreek (methi)",
+      "category": "vegetable",
+      "score": 0.7493657817063714,
+      "confidence": "low",
+      "status": "conditional",
+      "checks": {
+        "light_margin_hours": 0.0,
+        "light_type_match": 1.0,
+        "temperature_margin_c": 2.0,
+        "ph_margin": 0.5,
+        "diameter_margin_cm": 5.0,
+        "depth_margin_cm": 7.0,
+        "volume_margin_l": 6.0,
+        "space_margin_m2": 1.9936,
+        "water_margin_days": 0.0,
+        "location_match": 1.0,
+        "drainage_match": 1.0,
+        "support_match": null,
+        "season_match": 1.0
+      },
+      "warnings": [
+        "Provisional catalogue requirements; model trained on synthetic labels.",
+        "Unverified or unavailable checks: support_match"
+      ],
+      "estimated_fields": "sunlight_hours_min;sunlight_class;temperature_min;temperature_max;temperature_min_c;temperature_max_c;ph_min;ph_max;pot_diameter_min_cm;pot_depth_min_cm;pot_volume_min_l;water_check_days;water_need;growing_medium;hyderabad_sowing_months;spacing_cm;common_pests;indoor_suitable;balcony_suitable;terrace_suitable;drainage_required",
+      "training_support_distance": 0.5887079895736177,
+      "outside_synthetic_support": false
+    },
+    {
+      "plant_id": "beetroot",
+      "common_name": "Beetroot",
+      "category": "vegetable",
+      "score": 0.6912668442713642,
+      "confidence": "low",
+      "status": "conditional",
+      "checks": {
+        "light_margin_hours": 0.0,
+        "light_type_match": 1.0,
+        "temperature_margin_c": -1.0,
+        "ph_margin": 0.5,
+        "diameter_margin_cm": 10.0,
+        "depth_margin_cm": 0.0,
+        "volume_margin_l": 10.1,
+        "space_margin_m2": 1.99,
+        "water_margin_days": 0.0,
+        "location_match": 1.0,
+        "drainage_match": 1.0,
+        "support_match": 1.0,
+        "season_match": 1.0
+      },
+      "warnings": [
+        "Provisional catalogue requirements; model trained on synthetic labels.",
+        "Outside listed preferred temperature range."
+      ],
+      "estimated_fields": "sunlight_hours_min;sunlight_class;temperature_min;temperature_max;temperature_min_c;temperature_max_c;ph_min;ph_max;pot_diameter_min_cm;pot_depth_min_cm;water_check_days;water_need;growing_medium;hyderabad_sowing_months;spacing_cm;common_pests;indoor_suitable;balcony_suitable;terrace_suitable;growth_habit;life_cycle;mature_height_cm;support_needed;drainage_required",
+      "training_support_distance": 1.0050962700576107,
+      "outside_synthetic_support": false
+    },
+    {
+      "plant_id": "amaranth",
+      "common_name": "Leaf amaranth (chaulai)",
+      "category": "vegetable",
+      "score": 0.6568799332038806,
+      "confidence": "low",
+      "status": "conditional",
+      "checks": {
+        "light_margin_hours": 0.0,
+        "light_type_match": 1.0,
+        "temperature_margin_c": 6.0,
+        "ph_margin": 0.5,
+        "diameter_margin_cm": 5.0,
+        "depth_margin_cm": 5.0,
+        "volume_margin_l": 4.0,
+        "space_margin_m2": 1.99,
+        "water_margin_days": 0.0,
+        "location_match": 1.0,
+        "drainage_match": 1.0,
+        "support_match": 1.0,
+        "season_match": 0.0
+      },
+      "warnings": [
+        "Provisional catalogue requirements; model trained on synthetic labels.",
+        "Outside listed Hyderabad sowing months."
+      ],
+      "estimated_fields": "sunlight_hours_min;sunlight_class;temperature_min;temperature_max;temperature_min_c;temperature_max_c;ph_min;ph_max;pot_diameter_min_cm;pot_depth_min_cm;pot_volume_min_l;water_check_days;water_need;growing_medium;hyderabad_sowing_months;spacing_cm;common_pests;indoor_suitable;balcony_suitable;terrace_suitable;growth_habit;life_cycle;mature_height_cm;support_needed;drainage_required",
+      "training_support_distance": 0.8895803921504669,
+      "outside_synthetic_support": false
+    },
+    {
+      "plant_id": "lettuce",
+      "common_name": "Leaf lettuce",
+      "category": "vegetable",
+      "score": 0.00951695565031411,
+      "confidence": "low",
+      "status": "conditional",
+      "checks": {
+        "light_margin_hours": 1.0,
+        "light_type_match": 1.0,
+        "temperature_margin_c": -3.0,
+        "ph_margin": 0.5,
+        "diameter_margin_cm": 10.0,
+        "depth_margin_cm": 10.0,
+        "volume_margin_l": 10.1,
+        "space_margin_m2": 1.96,
+        "water_margin_days": 0.0,
+        "location_match": 1.0,
+        "drainage_match": 1.0,
+        "support_match": 1.0,
+        "season_match": 1.0
+      },
+      "warnings": [
+        "Provisional catalogue requirements; model trained on synthetic labels.",
+        "Outside listed preferred temperature range."
+      ],
+      "estimated_fields": "sunlight_hours_min;sunlight_class;temperature_min;temperature_max;temperature_min_c;temperature_max_c;ph_min;ph_max;pot_diameter_min_cm;pot_depth_min_cm;water_check_days;water_need;growing_medium;days_to_harvest;hyderabad_sowing_months;spacing_cm;common_pests;indoor_suitable;balcony_suitable;terrace_suitable;growth_habit;life_cycle;mature_height_cm;support_needed;drainage_required",
+      "training_support_distance": 1.0079676524103531,
+      "outside_synthetic_support": false
+    },
+    {
+      "plant_id": "turnip",
+      "common_name": "Turnip",
+      "category": "vegetable",
+      "score": 0.00951695565031411,
+      "confidence": "low",
+      "status": "conditional",
+      "checks": {
+        "light_margin_hours": 0.0,
+        "light_type_match": 1.0,
+        "temperature_margin_c": -2.0,
+        "ph_margin": 0.5,
+        "diameter_margin_cm": 5.0,
+        "depth_margin_cm": 0.0,
+        "volume_margin_l": 4.0,
+        "space_margin_m2": 1.99,
+        "water_margin_days": 0.0,
+        "location_match": 1.0,
+        "drainage_match": 1.0,
+        "support_match": 1.0,
+        "season_match": 1.0
+      },
+      "warnings": [
+        "Provisional catalogue requirements; model trained on synthetic labels.",
+        "Outside listed preferred temperature range."
+      ],
+      "estimated_fields": "sunlight_hours_min;sunlight_class;temperature_min;temperature_max;temperature_min_c;temperature_max_c;ph_min;ph_max;pot_diameter_min_cm;pot_depth_min_cm;pot_volume_min_l;water_check_days;water_need;growing_medium;hyderabad_sowing_months;spacing_cm;common_pests;indoor_suitable;balcony_suitable;terrace_suitable;growth_habit;life_cycle;mature_height_cm;support_needed;drainage_required",
+      "training_support_distance": 1.038113804431192,
+      "outside_synthetic_support": false
+    }
+  ],
+  "eligible_count": 8,
+  "excluded": [
+    {
+      "plant_id": "tomato",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l"
+      ]
+    },
+    {
+      "plant_id": "chilli",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l"
+      ]
+    },
+    {
+      "plant_id": "brinjal",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l"
+      ]
+    },
+    {
+      "plant_id": "okra",
+      "reasons": [
+        "light_margin_hours",
+        "depth_margin_cm",
+        "volume_margin_l"
+      ]
+    },
+    {
+      "plant_id": "carrot",
+      "reasons": [
+        "light_margin_hours",
+        "depth_margin_cm"
+      ]
+    },
+    {
+      "plant_id": "beans",
+      "reasons": [
+        "light_margin_hours"
+      ]
+    },
+    {
+      "plant_id": "mint",
+      "reasons": [
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "basil",
+      "reasons": [
+        "light_margin_hours",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "curry_leaf",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "lemongrass",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "parsley",
+      "reasons": [
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "lemon",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "guava",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "location_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "papaya",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "space_margin_m2",
+        "location_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "strawberry",
+      "reasons": [
+        "light_margin_hours",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "marigold",
+      "reasons": [
+        "light_margin_hours",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "rose",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "jasmine",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "hibiscus",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "money_plant",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "snake_plant",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "bitter_gourd",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l"
+      ]
+    },
+    {
+      "plant_id": "broad_bean",
+      "reasons": [
+        "light_margin_hours",
+        "depth_margin_cm",
+        "volume_margin_l"
+      ]
+    },
+    {
+      "plant_id": "cluster_bean",
+      "reasons": [
+        "light_margin_hours",
+        "depth_margin_cm",
+        "volume_margin_l"
+      ]
+    },
+    {
+      "plant_id": "cowpea",
+      "reasons": [
+        "light_margin_hours",
+        "depth_margin_cm",
+        "volume_margin_l"
+      ]
+    },
+    {
+      "plant_id": "cucumber",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l"
+      ]
+    },
+    {
+      "plant_id": "onion",
+      "reasons": [
+        "light_margin_hours"
+      ]
+    },
+    {
+      "plant_id": "cabbage",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l"
+      ]
+    },
+    {
+      "plant_id": "cauliflower",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l"
+      ]
+    },
+    {
+      "plant_id": "bottle_gourd",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l"
+      ]
+    },
+    {
+      "plant_id": "ridge_gourd",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l"
+      ]
+    },
+    {
+      "plant_id": "snake_gourd",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l"
+      ]
+    },
+    {
+      "plant_id": "pumpkin",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "space_margin_m2"
+      ]
+    },
+    {
+      "plant_id": "ash_gourd",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "space_margin_m2"
+      ]
+    },
+    {
+      "plant_id": "watermelon",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "muskmelon",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "gongura",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l"
+      ]
+    },
+    {
+      "plant_id": "tulsi",
+      "reasons": [
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "ginger",
+      "reasons": [
+        "diameter_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "turmeric",
+      "reasons": [
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "aloe_vera",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "banana",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "space_margin_m2",
+        "location_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "acid_lime",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "mango",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "space_margin_m2",
+        "location_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "sapota",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "space_margin_m2",
+        "location_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "bougainvillea",
+      "reasons": [
+        "light_margin_hours",
+        "diameter_margin_cm",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "ixora",
+      "reasons": [
+        "depth_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "periwinkle",
+      "reasons": [
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "portulaca",
+      "reasons": [
+        "light_margin_hours",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "zinnia",
+      "reasons": [
+        "light_margin_hours",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "petunia",
+      "reasons": [
+        "light_margin_hours",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "chrysanthemum",
+      "reasons": [
+        "light_margin_hours",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "calendula",
+      "reasons": [
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "monstera",
+      "reasons": [
+        "light_type_match",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "peace_lily",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "spider_plant",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "rubber_plant",
+      "reasons": [
+        "light_type_match",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "zz_plant",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "philodendron",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "aglaonema",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "dragon_tree",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "syngonium",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "anthurium",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "jade_plant",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "boston_fern",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "lucky_bamboo",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "fiddle_leaf_fig",
+      "reasons": [
+        "light_type_match",
+        "depth_margin_cm",
+        "volume_margin_l",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "calathea",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    },
+    {
+      "plant_id": "moth_orchid",
+      "reasons": [
+        "light_type_match",
+        "category preference"
+      ]
+    }
+  ],
+  "score_meaning": "Model score for synthetic-rule suitability, not probability of actual growth success.",
+  "training_support_threshold": 2.030623928235621,
+  "training_support_basis": "95th percentile of validation mean 5-neighbour distance in standardized synthetic feature space"
+}
